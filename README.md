@@ -18,4 +18,4 @@ pip install -r requirements.txt
 jupyter notebook Rapport_modelisation_GB-4.ipynb
 ```
 
-L'exécution complète prend environ une minute, à cause des 800 000 parties simulées en partie 5.
+L'exécution complète prend environ deux minutes, à cause des 200 000 parties simulées en partie 5 (une boucle simple, avec `random`).
